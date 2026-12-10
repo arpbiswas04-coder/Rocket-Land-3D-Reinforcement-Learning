@@ -1,0 +1,1395 @@
+{
+  "stage": "inbound",
+  "controller": "neural policy",
+  "episodes": 30,
+  "successes": 30,
+  "objective": "descending landing v3",
+  "max_free_rise_m": 0.0,
+  "max_success_free_rise_m": 0.0,
+  "max_success_upward_speed_mps": 0.0,
+  "reasons": {
+    "landed": 30
+  },
+  "results": [
+    {
+      "seed": 99000,
+      "reward": 150.5766148317922,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22995985313329906,
+      "elapsed_seconds": 19.6,
+      "lateral_error": 0.01950439306547189,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -6.04245624271813,
+          -1.4003691775743583,
+          32.997981303716784
+        ],
+        "velocity": [
+          -0.13171039106424282,
+          0.16619619503169986,
+          -0.4808832683122972
+        ],
+        "quaternion": [
+          0.9999458611460454,
+          0.0011503051725513529,
+          -0.005732377743245478,
+          0.008607637324628024
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006712076571169234,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99001,
+      "reward": 165.00518474711953,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22982442955468046,
+      "elapsed_seconds": 20.466666666666665,
+      "lateral_error": 0.015920907996565373,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          4.954092968779232,
+          2.961512534535359,
+          40.48512518669389
+        ],
+        "velocity": [
+          0.1634439883704179,
+          0.023525809070418763,
+          -1.061319600942778
+        ],
+        "quaternion": [
+          0.9999563764844891,
+          -0.00064972329119309,
+          -0.009294721202309154,
+          -0.0006566166513783435
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005294935894673003,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99002,
+      "reward": 181.18285823865435,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22981574839316954,
+      "elapsed_seconds": 21.53333333333333,
+      "lateral_error": 0.01615468029276032,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          5.517044641454522,
+          2.083759110916569,
+          48.90769947823802
+        ],
+        "velocity": [
+          0.008873053120948438,
+          -0.1707445148957604,
+          -0.4726030339436077
+        ],
+        "quaternion": [
+          0.999947810786804,
+          0.002964076540669799,
+          0.009647695217278292,
+          -0.0015849069164168698
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006312038161695455,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99003,
+      "reward": 166.06535247742755,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22977518278933087,
+      "elapsed_seconds": 21.366666666666667,
+      "lateral_error": 0.018449661734339522,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -4.8638809557552225,
+          -7.184741926557942,
+          40.677158897148765
+        ],
+        "velocity": [
+          0.16150683416932005,
+          -0.13140990575192163,
+          -0.4292859996061888
+        ],
+        "quaternion": [
+          0.9999235572482867,
+          -0.007622320019768648,
+          -0.009720379744365484,
+          0.0005423237721620648
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0009054948133648821,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99004,
+      "reward": 178.81939383701638,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2298244505658762,
+      "elapsed_seconds": 21.933333333333334,
+      "lateral_error": 0.01606872052408363,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          6.805669558328953,
+          3.2298174681514737,
+          47.541652996206665
+        ],
+        "velocity": [
+          0.16519265790468296,
+          -0.11450538578729451,
+          -0.3194905124975138
+        ],
+        "quaternion": [
+          0.999971636347487,
+          0.0010156104012971523,
+          -0.00043631556823608454,
+          0.0074501452849655495
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.00042827552001067914,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99005,
+      "reward": 166.97522761413433,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2296693176885289,
+      "elapsed_seconds": 21.0,
+      "lateral_error": 0.01554386153966852,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          7.715108639033801,
+          0.24355390961524392,
+          41.19426447258526
+        ],
+        "velocity": [
+          0.07973061741301551,
+          -0.13524443802877562,
+          -1.1540922074372202
+        ],
+        "quaternion": [
+          0.9999393402191219,
+          0.008845143247290764,
+          -0.00034591002359812633,
+          0.0065543626187167
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.00040273967872916927,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99006,
+      "reward": 181.7404993934101,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22990937162923278,
+      "elapsed_seconds": 22.066666666666666,
+      "lateral_error": 0.017502347423520033,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -4.370349599945671,
+          6.7999620727833765,
+          48.84048086201341
+        ],
+        "velocity": [
+          -0.13040214956921653,
+          -0.16925768967631027,
+          -1.0775688451339023
+        ],
+        "quaternion": [
+          0.9998786716347976,
+          0.005472312513600738,
+          -0.01213876179057587,
+          -0.008083703840294684
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0007256137627704717,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99007,
+      "reward": 167.58188844571646,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22987533201604943,
+      "elapsed_seconds": 19.866666666666667,
+      "lateral_error": 0.01688036613359227,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          1.0996589495430253,
+          3.512208699805221,
+          41.9243745524023
+        ],
+        "velocity": [
+          0.06766535269275675,
+          0.0065788999528100245,
+          -1.3163652177602996
+        ],
+        "quaternion": [
+          0.999870693790396,
+          -0.00471955466195045,
+          0.011255435433290955,
+          0.010470753368877882
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.000800873534900326,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99008,
+      "reward": 153.14400346117665,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22988453389001584,
+      "elapsed_seconds": 20.566666666666666,
+      "lateral_error": 0.015414267225563832,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          6.452697737297175,
+          7.668264816859187,
+          33.25200099947572
+        ],
+        "velocity": [
+          0.17685745398184127,
+          -0.1263846069254319,
+          -1.3871812465635194
+        ],
+        "quaternion": [
+          0.9999587023264566,
+          0.005574179323858435,
+          0.006498728470934311,
+          0.0030477359983421795
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0007476625842111062,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99009,
+      "reward": 152.60032012691994,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2297930241353635,
+      "elapsed_seconds": 18.933333333333334,
+      "lateral_error": 0.015901598195709084,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          3.1582008519343123,
+          2.3915458308868836,
+          34.26886124932251
+        ],
+        "velocity": [
+          -0.04068959495559463,
+          0.12340428156831268,
+          -0.8054406689472404
+        ],
+        "quaternion": [
+          0.9999596952084197,
+          0.003538425331470575,
+          -0.006692340308143349,
+          0.0048270162686977975
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006835085511509575,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99010,
+      "reward": 154.62449807193397,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22974108814131666,
+      "elapsed_seconds": 19.4,
+      "lateral_error": 0.016356621456560864,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          2.3265614152769096,
+          -4.343269722110822,
+          35.19007262243059
+        ],
+        "velocity": [
+          0.12388508368199003,
+          -0.13170949644795582,
+          -1.0314161102903614
+        ],
+        "quaternion": [
+          0.9999109818120674,
+          -0.008093842958086085,
+          0.009729332149630397,
+          -0.004225902710631505
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005713585238433794,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99011,
+      "reward": 163.23556011715766,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2298939207611412,
+      "elapsed_seconds": 21.266666666666666,
+      "lateral_error": 0.016384317162853507,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          5.586925492840001,
+          7.774438089874874,
+          38.93200385098534
+        ],
+        "velocity": [
+          0.03835610798727157,
+          -0.1076432622811602,
+          -0.6348708883818859
+        ],
+        "quaternion": [
+          0.9999499701853023,
+          -0.0030632164157724426,
+          0.00855711034852366,
+          -0.004177283098673289
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006814249382127713,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99012,
+      "reward": 152.95022608187975,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2297320452810917,
+      "elapsed_seconds": 19.233333333333334,
+      "lateral_error": 0.01887360756663962,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -2.444220983554697,
+          -4.519009752228495,
+          34.28025180133791
+        ],
+        "velocity": [
+          0.19026915354842527,
+          0.11763559162116216,
+          -1.0175676399535096
+        ],
+        "quaternion": [
+          0.9999140389931307,
+          -0.011702421621107116,
+          0.003136691492783769,
+          0.00501289528367146
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0008045844163531157,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99013,
+      "reward": 149.60440451837,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22955191372631195,
+      "elapsed_seconds": 19.666666666666668,
+      "lateral_error": 0.014923584710917502,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          6.638886072361375,
+          -1.276583268661847,
+          32.39020795361735
+        ],
+        "velocity": [
+          -0.010325461157124571,
+          0.17135722378334467,
+          -0.3751223514538231
+        ],
+        "quaternion": [
+          0.9998721326309822,
+          0.010853856709183188,
+          0.0028753557005671477,
+          -0.011386154403633808
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006403435628090648,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99014,
+      "reward": 183.16110847882672,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2298364947578999,
+      "elapsed_seconds": 21.466666666666665,
+      "lateral_error": 0.016158553113977316,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          5.879784511081148,
+          0.0063481352315104544,
+          49.833731858901864
+        ],
+        "velocity": [
+          -0.07449825555895603,
+          0.17508484876212144,
+          -0.903199126551983
+        ],
+        "quaternion": [
+          0.9999218669514162,
+          0.0017255311802186876,
+          -0.010265809744317572,
+          -0.006920670836971054
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0007086648403200613,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99015,
+      "reward": 149.4848929933522,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22977738923253296,
+      "elapsed_seconds": 18.333333333333332,
+      "lateral_error": 0.016784591787310663,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          1.172947879311943,
+          -2.9637642344077673,
+          32.7629397979575
+        ],
+        "velocity": [
+          0.01957325319469469,
+          0.046098717938478806,
+          -0.37394578530192507
+        ],
+        "quaternion": [
+          0.9999118825665962,
+          -0.0068975777046458055,
+          -0.010514809122552036,
+          0.004253153306688923
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005878729328596677,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99016,
+      "reward": 173.30230933595828,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2298603257844805,
+      "elapsed_seconds": 20.0,
+      "lateral_error": 0.017736473314620995,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -2.3362182790361334,
+          -0.3164604635873598,
+          45.02291782687251
+        ],
+        "velocity": [
+          0.1431391302722826,
+          0.09165454371976917,
+          -0.6116084009348326
+        ],
+        "quaternion": [
+          0.9999080910276289,
+          0.006002604660027127,
+          -0.01214486204601774,
+          -0.0005296797727808697
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0008048851353814612,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99017,
+      "reward": 177.4710914472439,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22993441845025597,
+      "elapsed_seconds": 21.733333333333334,
+      "lateral_error": 0.017630296905443283,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -4.757401594873915,
+          5.963037392615348,
+          46.64892339550058
+        ],
+        "velocity": [
+          -0.1274423584257448,
+          0.09784169437748635,
+          -1.4168419462879727
+        ],
+        "quaternion": [
+          0.9999340591635205,
+          0.006039140445657063,
+          -0.007496583141583902,
+          0.006261577169070764
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005236698174471144,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99018,
+      "reward": 176.31545873659059,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22987878971532757,
+      "elapsed_seconds": 20.466666666666665,
+      "lateral_error": 0.017854912540848356,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -2.8486019921129735,
+          -1.3667543023605973,
+          46.49480691670791
+        ],
+        "velocity": [
+          0.10194325421454048,
+          -0.058137898475953936,
+          -1.0389341207896863
+        ],
+        "quaternion": [
+          0.9999311706170809,
+          0.010581097304665044,
+          -0.004698248877824563,
+          0.0019028572372598814
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0004918971887422074,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99019,
+      "reward": 162.15375383112575,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2297541766514925,
+      "elapsed_seconds": 20.666666666666668,
+      "lateral_error": 0.01716467409789721,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          1.2568619725550594,
+          -7.221784207361033,
+          38.75887561883128
+        ],
+        "velocity": [
+          -0.14387187112165664,
+          -0.00943040113692803,
+          -1.1461369747584198
+        ],
+        "quaternion": [
+          0.9999232677356126,
+          0.004579752677821488,
+          0.006281991506273827,
+          0.00964474411581531
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005193351423926629,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99020,
+      "reward": 169.80091755398527,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22990111505115948,
+      "elapsed_seconds": 20.6,
+      "lateral_error": 0.01687169889138469,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          1.3160324694786176,
+          5.755842658089904,
+          42.94590695087273
+        ],
+        "velocity": [
+          0.0012863613247039996,
+          -0.07077725833807666,
+          -0.8680105456977898
+        ],
+        "quaternion": [
+          0.9998943133355895,
+          0.010014232871752932,
+          -0.00028683151008242777,
+          0.010535417733764485
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0007268436421075108,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99021,
+      "reward": 179.81179372815657,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22984353749480316,
+      "elapsed_seconds": 22.166666666666668,
+      "lateral_error": 0.0179321235469779,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -7.145522790023213,
+          -6.503021110648859,
+          47.55825410740598
+        ],
+        "velocity": [
+          0.04183524076512507,
+          0.15500633864480018,
+          -1.0123128176993386
+        ],
+        "quaternion": [
+          0.9998776775753323,
+          0.004171951650801577,
+          0.009976475017169448,
+          -0.011300205848348944
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006752948472339426,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99022,
+      "reward": 146.7407975767311,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.23000283159600823,
+      "elapsed_seconds": 19.466666666666665,
+      "lateral_error": 0.015907528822971286,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          3.260404750005499,
+          7.152791881458869,
+          30.547998932431042
+        ],
+        "velocity": [
+          0.08128168044265027,
+          -0.14126388593686198,
+          -0.48636553244524977
+        ],
+        "quaternion": [
+          0.9999107162463767,
+          -0.010418714208184918,
+          -0.0004126870170542212,
+          -0.0083570101909816
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006661888651073866,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99023,
+      "reward": 154.15583832223854,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2300108753872135,
+      "elapsed_seconds": 19.933333333333334,
+      "lateral_error": 0.01908884988677333,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -6.860703474350004,
+          1.970871543988988,
+          34.69468704789898
+        ],
+        "velocity": [
+          0.17001543748085352,
+          0.10649197910860458,
+          -0.32879706360360067
+        ],
+        "quaternion": [
+          0.9999008841685205,
+          -0.008326033168346979,
+          -0.006368703836939948,
+          -0.009398862810356063
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005058581486032665,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99024,
+      "reward": 170.3299077004973,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22992323784335533,
+      "elapsed_seconds": 21.366666666666667,
+      "lateral_error": 0.018360483962783763,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -7.476039512611498,
+          0.9366994844994725,
+          43.112128639911596
+        ],
+        "velocity": [
+          -0.09728338515464352,
+          -0.1323360751462791,
+          -0.4607260904812339
+        ],
+        "quaternion": [
+          0.9999070798016927,
+          -0.00530712273399129,
+          -0.007960102527000038,
+          -0.009710972067583196
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005758071248012087,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99025,
+      "reward": 179.88169252636925,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22988995603554127,
+      "elapsed_seconds": 20.4,
+      "lateral_error": 0.017427104098692494,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -1.2313002652608827,
+          1.5345561369097354,
+          48.307725891358416
+        ],
+        "velocity": [
+          -0.18541281477187532,
+          -0.02388707377816285,
+          -1.2647447558667664
+        ],
+        "quaternion": [
+          0.999927837461506,
+          0.00949598719811551,
+          -0.006488956654349903,
+          -0.0034698037735752694
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0005273383997987935,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99026,
+      "reward": 152.9775242659372,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22995034552620508,
+      "elapsed_seconds": 20.166666666666668,
+      "lateral_error": 0.019565358540814762,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -7.9397625651812245,
+          -2.04478268502441,
+          33.72059601581128
+        ],
+        "velocity": [
+          -0.07629282633143722,
+          -0.18077957381319762,
+          -1.1779875421193808
+        ],
+        "quaternion": [
+          0.9999339258411113,
+          0.003131727727462375,
+          0.0021934296362399906,
+          -0.010840899402481497
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0006383564170313605,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99027,
+      "reward": 149.74842003214746,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.2297282951314132,
+      "elapsed_seconds": 18.666666666666668,
+      "lateral_error": 0.015656699388161534,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          2.9426292960857037,
+          2.132669710716927,
+          32.84742503279347
+        ],
+        "velocity": [
+          0.1355854429428608,
+          -0.06484736518352505,
+          -0.6795201825995678
+        ],
+        "quaternion": [
+          0.9999275408638506,
+          0.006780994487691299,
+          0.003995354588299367,
+          0.009108692411321872
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0009542027836406675,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99028,
+      "reward": 163.52916022990127,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22987629806604826,
+      "elapsed_seconds": 19.066666666666666,
+      "lateral_error": 0.0178019377764175,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -1.988481179529817,
+          -0.7009283938445918,
+          40.01147696165229
+        ],
+        "velocity": [
+          0.1372237650112757,
+          0.18862819964749744,
+          -0.4218503772944306
+        ],
+        "quaternion": [
+          0.9999303446623756,
+          -0.008548488683049178,
+          0.005296699623037681,
+          -0.006178522292722518
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.0007281690886751235,
+      "objective": "descending landing v3"
+    },
+    {
+      "seed": 99029,
+      "reward": 179.15627452268103,
+      "is_success": true,
+      "reason": "landed",
+      "support_seconds": 1.5000000000000013,
+      "contacts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "touchdown_speed": 0.22983783049870088,
+      "elapsed_seconds": 21.53333333333333,
+      "lateral_error": 0.017906401854890244,
+      "stage": "inbound",
+      "initial_state": {
+        "position": [
+          -4.390940335257193,
+          -4.484192875135358,
+          47.828255340219485
+        ],
+        "velocity": [
+          0.15992912247338492,
+          -0.17105074755263236,
+          -0.47873828408215624
+        ],
+        "quaternion": [
+          0.9999018853057176,
+          0.009822950436620296,
+          -0.002335872488036429,
+          0.009709433892396297
+        ],
+        "angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_free_rise_m": 0.0,
+      "upward_distance_m": 0.0,
+      "upward_seconds": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "post_contact_rise_m": 0.00040886508815862754,
+      "objective": "descending landing v3"
+    }
+  ]
+}

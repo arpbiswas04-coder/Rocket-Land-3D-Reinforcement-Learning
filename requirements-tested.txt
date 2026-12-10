@@ -1,0 +1,9 @@
+# Exact direct dependency versions used for the recorded benchmarks.
+# Not a complete transitive lock; CPU PyTorch uses its own package index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+mujoco==3.17.0
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+pygame==2.6.1
+torch==2.15.0+cpu

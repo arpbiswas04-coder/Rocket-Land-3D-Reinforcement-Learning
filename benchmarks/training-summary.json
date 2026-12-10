@@ -1,0 +1,71 @@
+{
+  "counting_note": "Collection rollouts only; excludes evaluation episodes and does not equate augmented examples with physical simulation steps.",
+  "completed_collection_rollouts": 736,
+  "selected_lineage_rollouts": 328,
+  "selected_final_stage_examples": 130002,
+  "runs": [
+    {
+      "run": "descent-v3",
+      "stages": [
+        "touchdown",
+        "approach",
+        "inbound",
+        "distant"
+      ],
+      "episodes_per_stage_per_round": 12,
+      "rounds": 3,
+      "collection_rollouts": 144,
+      "epochs_per_round": 30,
+      "final_accumulated_examples": 145355,
+      "selected_round_index": 2,
+      "contributes_to_shipped_lineage": false
+    },
+    {
+      "run": "descent-v3-conditioned",
+      "stages": [
+        "touchdown",
+        "approach",
+        "inbound",
+        "distant"
+      ],
+      "episodes_per_stage_per_round": 16,
+      "rounds": 3,
+      "collection_rollouts": 192,
+      "epochs_per_round": 40,
+      "final_accumulated_examples": 196603,
+      "selected_round_index": 1,
+      "contributes_to_shipped_lineage": true
+    },
+    {
+      "run": "distant-v2",
+      "stages": [
+        "touchdown",
+        "approach",
+        "inbound",
+        "distant"
+      ],
+      "episodes_per_stage_per_round": 16,
+      "rounds": 4,
+      "collection_rollouts": 256,
+      "epochs_per_round": 30,
+      "final_accumulated_examples": 196193,
+      "selected_round_index": 1,
+      "contributes_to_shipped_lineage": true
+    },
+    {
+      "run": "landing-v1",
+      "stages": [
+        "touchdown",
+        "approach",
+        "inbound"
+      ],
+      "episodes_per_stage_per_round": 12,
+      "rounds": 4,
+      "collection_rollouts": 144,
+      "epochs_per_round": 35,
+      "final_accumulated_examples": 82199,
+      "selected_round_index": 1,
+      "contributes_to_shipped_lineage": true
+    }
+  ]
+}

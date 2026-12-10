@@ -1,0 +1,17 @@
+{
+  "output": "runs\\descent-v3",
+  "episodes": 12,
+  "rounds": 3,
+  "epochs": 30,
+  "ppo_steps": 0,
+  "resume": "models\\distant.zip",
+  "stages": [
+    "touchdown",
+    "approach",
+    "inbound",
+    "distant"
+  ],
+  "augment_descent": true,
+  "method": "imitation + DAgger; optional PPO",
+  "seed": 42
+}

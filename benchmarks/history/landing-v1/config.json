@@ -1,0 +1,10 @@
+{
+  "output": "runs\\landing-v1",
+  "episodes": 12,
+  "rounds": 4,
+  "epochs": 35,
+  "ppo_steps": 0,
+  "resume": null,
+  "method": "imitation + DAgger; optional PPO",
+  "seed": 42
+}

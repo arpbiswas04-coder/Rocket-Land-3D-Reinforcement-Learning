@@ -1,0 +1,16 @@
+{
+  "output": "runs\\distant-v2",
+  "episodes": 16,
+  "rounds": 4,
+  "epochs": 30,
+  "ppo_steps": 0,
+  "resume": "models\\landing.zip",
+  "stages": [
+    "touchdown",
+    "approach",
+    "inbound",
+    "distant"
+  ],
+  "method": "imitation + DAgger; optional PPO",
+  "seed": 42
+}

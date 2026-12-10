@@ -1,0 +1,63 @@
+{
+  "model": "descent.zip",
+  "sha256": "52cc8946f7e4ff5583c8842865dd68b09ed7d05ddca63d28a07d0defc2623ddd",
+  "source": "runs/descent-v3-conditioned/round-1.zip",
+  "initial_checkpoint": "models/distant.zip",
+  "method": "demonstration-assisted learning + dataset aggregation + vertical-state augmentation; no PPO updates",
+  "features": "landing.features.DescentFeatures",
+  "training_config": "benchmarks/history/descent-v3-conditioned/config.json",
+  "training_history": "benchmarks/history/descent-v3-conditioned/history.json",
+  "selection": "39/40 validation successes (20000-20009 per stage), followed by 20/20 additional distant validation successes (30000-30019); selected before final test batch",
+  "teacher_used_in_playback": false,
+  "flight_state_clamping": false,
+  "descent_rules": {
+    "max_free_flight_rise_tolerance_m": 0.001,
+    "max_post_contact_rise_tolerance_m": 0.02,
+    "checks": "every physics substep"
+  },
+  "held_out_evaluation": [
+    {
+      "stage": "distant",
+      "controller": "neural policy",
+      "episodes": 60,
+      "successes": 59,
+      "objective": "descending landing v3",
+      "max_free_rise_m": 0.0,
+      "max_success_free_rise_m": 0.0,
+      "max_success_upward_speed_mps": 0.0,
+      "reasons": {
+        "landed": 59,
+        "post-contact rise": 1
+      },
+      "seed_start": 98000,
+      "seed_end": 98059,
+      "max_upward_distance_m": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "max_post_contact_rise_m": 0.020000793037548092
+    },
+    {
+      "stage": "inbound",
+      "controller": "neural policy",
+      "episodes": 30,
+      "successes": 30,
+      "objective": "descending landing v3",
+      "max_free_rise_m": 0.0,
+      "max_success_free_rise_m": 0.0,
+      "max_success_upward_speed_mps": 0.0,
+      "reasons": {
+        "landed": 30
+      },
+      "seed_start": 99000,
+      "seed_end": 99029,
+      "max_upward_distance_m": 0.0,
+      "max_upward_speed_mps": 0.0,
+      "max_post_contact_rise_m": 0.0009542027836406675
+    }
+  ],
+  "limitations": [
+    "finite tests do not guarantee success for every random start",
+    "one distant test failed on post-contact rise",
+    "constant mass and fixed legs; no aerodynamics or wind"
+  ],
+  "historical_source_note": "Source and parent checkpoint paths are historical provenance. Superseded checkpoints and raw runs are not distributed; the selected checkpoint is bundled."
+}

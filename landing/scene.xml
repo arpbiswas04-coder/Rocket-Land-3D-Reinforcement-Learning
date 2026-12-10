@@ -1,0 +1,36 @@
+<mujoco model="Booster ground landing prototype">
+<compiler angle="radian"/>
+<option timestep="0.004166666666666667" gravity="0 0 -9.81" integrator="implicitfast" iterations="60"/>
+<default><geom friction="1 .01 .001" solref=".015 1" solimp=".95 .99 .001"/><default class="visual"><geom contype="0" conaffinity="0" group="1"/></default></default>
+<worldbody>
+<light pos="5 -10 30" dir="-.2 .3 -1" directional="true"/>
+<geom name="ground" type="plane" size="100 100 .1" rgba=".18 .23 .25 1"/>
+<geom name="pad" type="cylinder" size="9 .1" pos="0 0 .1" rgba=".22 .26 .29 1"/>
+<body name="booster" pos="0 0 20">
+<freejoint name="flight"/>
+<inertial pos="0 0 0" mass="1200" diaginertia="6515 6515 240"/>
+<geom name="hull" type="cylinder" size=".62 4" rgba=".87 .89 .9 1"/>
+<geom class="visual" type="cylinder" size=".63 .65" pos="0 0 3.4" rgba=".16 .19 .23 1"/>
+<geom class="visual" type="cylinder" size=".635 .45" pos="0 0 -3.55" rgba=".2 .22 .25 1"/>
+<geom name="engine" type="cylinder" size=".28 .22" pos="0 0 -4.15" rgba=".12 .15 .18 1"/>
+<geom class="visual" type="cylinder" size=".625 .018" pos="0 0 -2" rgba=".48 .53 .57 1"/>
+<geom class="visual" type="cylinder" size=".625 .018" pos="0 0 -1" rgba=".48 .53 .57 1"/>
+<geom class="visual" type="cylinder" size=".625 .018" pos="0 0 1" rgba=".48 .53 .57 1"/>
+<geom class="visual" type="cylinder" size=".625 .018" pos="0 0 2.7" rgba=".48 .53 .57 1"/>
+<geom name="leg0" type="capsule" fromto="0.4030508652763321 0.4030508652763321 -2.3 1.6263455967290592 1.6263455967290592 -4.9" size=".085" rgba=".19 .23 .28 1"/>
+<geom name="brace0" type="capsule" fromto="0.4030508652763321 0.4030508652763321 -3.8 1.6263455967290592 1.6263455967290592 -4.9" size=".045" rgba=".62 .68 .72 1"/>
+<geom name="foot0" type="box" pos="1.6263455967290592 1.6263455967290592 -4.95" size=".23 .23 .1" rgba=".15 .19 .23 1"/>
+<geom class="visual" type="box" pos="0.5515432893255071 0.5515432893255071 2.8" size=".28 .28 .045" rgba=".2 .24 .28 1"/>
+<geom name="leg1" type="capsule" fromto="-0.403050865276332 0.4030508652763321 -2.3 -1.626345596729059 1.6263455967290592 -4.9" size=".085" rgba=".19 .23 .28 1"/>
+<geom name="brace1" type="capsule" fromto="-0.403050865276332 0.4030508652763321 -3.8 -1.626345596729059 1.6263455967290592 -4.9" size=".045" rgba=".62 .68 .72 1"/>
+<geom name="foot1" type="box" pos="-1.626345596729059 1.6263455967290592 -4.95" size=".23 .23 .1" rgba=".15 .19 .23 1"/>
+<geom class="visual" type="box" pos="-0.551543289325507 0.5515432893255071 2.8" size=".28 .28 .045" rgba=".2 .24 .28 1"/>
+<geom name="leg2" type="capsule" fromto="-0.40305086527633216 -0.403050865276332 -2.3 -1.6263455967290597 -1.626345596729059 -4.9" size=".085" rgba=".19 .23 .28 1"/>
+<geom name="brace2" type="capsule" fromto="-0.40305086527633216 -0.403050865276332 -3.8 -1.6263455967290597 -1.626345596729059 -4.9" size=".045" rgba=".62 .68 .72 1"/>
+<geom name="foot2" type="box" pos="-1.6263455967290597 -1.626345596729059 -4.95" size=".23 .23 .1" rgba=".15 .19 .23 1"/>
+<geom class="visual" type="box" pos="-0.5515432893255072 -0.551543289325507 2.8" size=".28 .28 .045" rgba=".2 .24 .28 1"/>
+<geom name="leg3" type="capsule" fromto="0.40305086527633194 -0.40305086527633216 -2.3 1.6263455967290588 -1.6263455967290597 -4.9" size=".085" rgba=".19 .23 .28 1"/>
+<geom name="brace3" type="capsule" fromto="0.40305086527633194 -0.40305086527633216 -3.8 1.6263455967290588 -1.6263455967290597 -4.9" size=".045" rgba=".62 .68 .72 1"/>
+<geom name="foot3" type="box" pos="1.6263455967290588 -1.6263455967290597 -4.95" size=".23 .23 .1" rgba=".15 .19 .23 1"/>
+<geom class="visual" type="box" pos="0.551543289325507 -0.5515432893255072 2.8" size=".28 .28 .045" rgba=".2 .24 .28 1"/>
+</body></worldbody></mujoco>

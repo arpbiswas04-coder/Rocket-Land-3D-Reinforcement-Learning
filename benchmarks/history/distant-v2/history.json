@@ -1,0 +1,180 @@
+[
+  {
+    "round": 0,
+    "samples": 47914,
+    "validation_successes": 32,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 2,
+        "reasons": {
+          "landed": 2,
+          "tipped over": 5,
+          "hard landing": 3
+        }
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "samples": 96902,
+    "validation_successes": 40,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "samples": 147087,
+    "validation_successes": 40,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "samples": 196193,
+    "validation_successes": 40,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "reasons": {
+          "landed": 10
+        }
+      }
+    ]
+  }
+]

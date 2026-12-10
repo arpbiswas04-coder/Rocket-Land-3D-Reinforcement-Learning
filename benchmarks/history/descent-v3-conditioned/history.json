@@ -1,0 +1,187 @@
+[
+  {
+    "round": 0,
+    "samples": 63531,
+    "validation_successes": 31,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 9,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 9,
+          "post-contact rise": 1
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 2,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "hard landing": 6,
+          "post-contact rise": 2,
+          "landed": 2
+        }
+      }
+    ]
+  },
+  {
+    "round": 1,
+    "samples": 130002,
+    "validation_successes": 39,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 9,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 9,
+          "post-contact rise": 1
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "samples": 196603,
+    "validation_successes": 38,
+    "validation_episodes": 40,
+    "stages": [
+      {
+        "stage": "touchdown",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 8,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "post-contact rise": 2,
+          "landed": 8
+        }
+      },
+      {
+        "stage": "approach",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "inbound",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      },
+      {
+        "stage": "distant",
+        "controller": "neural policy",
+        "episodes": 10,
+        "successes": 10,
+        "objective": "descending landing v3",
+        "max_free_rise_m": 0.0,
+        "max_success_free_rise_m": 0.0,
+        "max_success_upward_speed_mps": 0.0,
+        "reasons": {
+          "landed": 10
+        }
+      }
+    ]
+  }
+]
